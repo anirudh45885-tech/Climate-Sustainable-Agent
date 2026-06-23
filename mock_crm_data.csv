@@ -1,0 +1,11 @@
+record_id,supplier_name,supplier_location,shipment_distance_km,shipment_frequency_per_month,transport_mode,client_name,client_visit_distance_km,visit_mode,monthly_energy_kwh
+1,GreenParts Co,Mumbai,1200,4,truck,Acme Retail,15,car,1800
+2,FastSupply Ltd,Delhi,1400,2,truck,Acme Retail,15,car,1800
+3,LocalCraft Inc,Pune,150,8,truck,Bright Solutions,40,car,950
+4,GreenParts Co,Mumbai,1200,4,truck,Bright Solutions,40,car,950
+5,EcoMaterials,Bangalore,900,3,rail,Nova Traders,5,virtual,1200
+6,FastSupply Ltd,Delhi,1400,2,truck,Nova Traders,5,virtual,1200
+7,LocalCraft Inc,Pune,150,8,truck,Sunrise Corp,60,car,2100
+8,EcoMaterials,Bangalore,900,3,rail,Sunrise Corp,60,car,2100
+9,GreenParts Co,Mumbai,1200,4,truck,Acme Retail,15,car,1800
+10,EcoMaterials,Bangalore,900,3,rail,Bright Solutions,40,car,950
